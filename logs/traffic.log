@@ -1,0 +1,12 @@
+2026-02-14 14:59:01,130 | INFO | Line:6 | Traffic Simulation Started
+2026-02-14 14:59:11,434 | INFO | Line:7 | Traffic Signal created with vehicle count= 50
+2026-02-14 14:59:11,435 | INFO | Line:7 | Traffic Signal created with vehicle count= 40
+2026-02-14 14:59:11,435 | INFO | Line:11 | SignalController started for City Signal
+2026-02-14 14:59:11,435 | INFO | Line:12 | Calculating green time for the city signal
+2026-02-14 14:59:11,435 | INFO | Line:13 | City Signal ---> Green for 60 seconds
+2026-02-14 14:59:11,435 | INFO | Line:14 | SignalController operation completed
+2026-02-14 14:59:11,435 | INFO | Line:11 | SignalController started for Highway Signal
+2026-02-14 14:59:11,435 | INFO | Line:12 | Calculating green time for the highway signal
+2026-02-14 14:59:11,436 | INFO | Line:13 | Highway Signal ---> Green for 90 seconds
+2026-02-14 14:59:11,436 | INFO | Line:14 | SignalController operation completed
+2026-02-14 14:59:11,436 | INFO | Line:19 | Simulation Completed
